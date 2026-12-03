@@ -4,9 +4,9 @@ title: Support
 permalink: /support/
 ---
 
-# StyleAI Support
+# Egeria Support
 
-Thank you for using **StyleAI — Smart Closet**. Whether you need help with your subscription, AI wardrobe features, or account management, we're here to help.
+Thank you for using **Egeria — Smart Closet**. Whether you need help with your subscription, AI wardrobe features, or account management, we're here to help.
 
 ## Contact Us
 
@@ -33,21 +33,21 @@ If you have questions, feedback, or need assistance, please reach out:
   <details class="faq-item">
     <summary>How do I restore my purchases?</summary>
     <div class="faq-answer">
-      <p>Go to <strong>Settings &rarr; Subscription &rarr; Restore Purchases</strong> inside the StyleAI app to restore any active or previous StyleAI Plus or Pro subscription linked to your Apple ID.</p>
+      <p>Go to <strong>Settings &rarr; Subscription &rarr; Restore Purchases</strong> inside the Egeria app to restore any active or previous Egeria Plus or Pro subscription linked to your Apple ID.</p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary>How do I manage or cancel my subscription?</summary>
     <div class="faq-answer">
-      <p>All payments and renewals are handled directly by Apple (App Store) and RevenueCat. To change or cancel your plan, open your device's <strong>Settings &rarr; Apple Account &rarr; Subscriptions</strong> and select <strong>StyleAI</strong>.</p>
+      <p>All payments and renewals are handled directly by Apple (App Store) and RevenueCat. To change or cancel your plan, open your device's <strong>Settings &rarr; Apple Account &rarr; Subscriptions</strong> and select <strong>Egeria</strong>.</p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary>What are AI usage credits?</summary>
     <div class="faq-answer">
-      <p>StyleAI Plus and Pro plans include recurring AI usage credits for features such as Smart Detect, outfit extraction, and Virtual Try-On within your billing period.</p>
+      <p>Egeria Plus and Pro plans include recurring AI usage credits for features such as Smart Detect, outfit extraction, and Virtual Try-On within your billing period.</p>
     </div>
   </details>
 </div>
@@ -81,9 +81,9 @@ If you have questions, feedback, or need assistance, please reach out:
 
 <div class="faq-group">
   <details class="faq-item">
-    <summary>Can I use StyleAI without creating an account?</summary>
+    <summary>Can I use Egeria without creating an account?</summary>
     <div class="faq-answer">
-      <p>Yes. You can use StyleAI anonymously without providing personal information. Signing in with Email, Apple, or Google enables cloud backup and cross-device synchronization.</p>
+      <p>Yes. You can use Egeria anonymously without providing personal information. Signing in with Email, Apple, or Google enables cloud backup and cross-device synchronization.</p>
     </div>
   </details>
 
@@ -106,7 +106,7 @@ If you have questions, feedback, or need assistance, please reach out:
 
 <div class="faq-group">
   <details class="faq-item">
-    <summary>What data does StyleAI collect?</summary>
+    <summary>What data does Egeria collect?</summary>
     <div class="faq-answer">
       <p>We only collect data required to deliver core wardrobe, outfit, weather, and subscription features. We do <strong>not</strong> collect advertising identifiers (IDFA/GAID), use third-party analytics SDKs, or track you across apps. Please see our <a href="{{ '/privacy-policy' | relative_url }}">Privacy Policy</a> for full details.</p>
     </div>

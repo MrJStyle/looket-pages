@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**StyleAI - Smart Closet**
+**Egeria - Smart Closet**
 
 *Last Updated: June 30, 2026*
 
@@ -13,7 +13,7 @@ title: Privacy Policy
 
 ## Introduction
 
-StyleAI ("we," "our," or "us") operates the StyleAI - Smart Closet mobile application (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App.
+Egeria ("we," "our," or "us") operates the Egeria - Smart Closet mobile application (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App.
 
 By using the App, you agree to the collection and use of information in accordance with this policy. If you do not agree with the terms of this Privacy Policy, please do not use the App.
 
@@ -52,7 +52,7 @@ Location access is entirely optional. You can deny or revoke location permission
 
 ### 4. Subscription & Purchase Data
 
-When you subscribe to StyleAI Plus or Pro:
+When you subscribe to Egeria Plus or Pro:
 
 - **Subscription tier** — your current plan (Free, Plus, or Pro).
 - **Usage credits** — the number of AI-powered features you have used within your billing period.
