@@ -1,11 +1,11 @@
 ---
 layout: home
-title: Egeria Legal & Support
+title: Looket Legal & Support
 ---
 
 <section class="hero">
   <span class="eyebrow">Legal &amp; Support Hub</span>
-  <h1>Egeria — Smart Closet</h1>
+  <h1>Looket — Smart Closet</h1>
   <p class="hero-lead">
     Intelligent wardrobe organization and AI-powered outfit curation. Find our privacy commitments, subscription guidance, and account support below.
   </p>
@@ -17,7 +17,7 @@ title: Egeria Legal & Support
       <div class="hub-card-kicker">01 · Legal</div>
       <h2 class="hub-card-title">Privacy Policy</h2>
       <p class="hub-card-desc">
-        Learn how Egeria collects, uses, stores, and protects your wardrobe photos, outfit data, and account information.
+        Learn how Looket collects, uses, stores, and protects your wardrobe photos, outfit data, and account information.
       </p>
     </div>
     <span class="hub-card-action">Read Privacy Policy &rarr;</span>

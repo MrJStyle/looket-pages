@@ -1,2 +1,2 @@
 # styleai-pages
-Egeria public legal and support pages
+Looket public legal and support pages
