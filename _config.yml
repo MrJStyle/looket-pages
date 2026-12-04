@@ -1,7 +1,7 @@
 title: Looket
 description: Legal and support pages for Looket — Smart Closet
-baseurl: "/styleai-pages"
+baseurl: "/looket-pages"
 markdown: kramdown
 
 # Uncomment and update when custom domain is ready (and set baseurl to ""):
-# url: "https://styleai.app"
+# url: "https://looket.app"
