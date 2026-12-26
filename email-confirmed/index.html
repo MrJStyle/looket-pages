@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Looket — Email Verified</title>
+<meta name="robots" content="noindex, nofollow" />
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 24px; background: #FAFAFA; color: #1A1A1A;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  }
+  .card {
+    width: 100%; max-width: 420px; background: #FFFFFF; border: 1px solid #E5E5EA;
+    border-radius: 20px; padding: 36px 28px 32px; text-align: center;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  }
+  .brand { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 24px; }
+  .brand img {
+    width: 32px; height: 32px; border-radius: 8px;
+    border: 1px solid #E5E5EA; display: block;
+  }
+  .wordmark { font-size: 19px; font-weight: 700; letter-spacing: -0.4px; }
+  .check {
+    width: 56px; height: 56px; border-radius: 999px; background: #E8F5E8; color: #34C759;
+    display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;
+    font-size: 28px; font-weight: 700;
+  }
+  .eyebrow {
+    margin: 0 0 8px; font-size: 11px; font-weight: 600; letter-spacing: 1px;
+    text-transform: uppercase; color: #C9A961;
+  }
+  h1 { margin: 0 0 10px; font-size: 24px; line-height: 30px; letter-spacing: -0.4px; }
+  p { margin: 0 0 24px; font-size: 15px; line-height: 22px; color: #666666; }
+  .btn {
+    display: block; width: 100%; padding: 14px 20px; border-radius: 12px;
+    background: #1A1A1A; color: #FFFFFF; text-decoration: none;
+    font-size: 15px; font-weight: 600; letter-spacing: -0.1px;
+  }
+  .sub { margin: 16px 0 0; font-size: 12px; line-height: 18px; color: #999999; }
+  .sub a { color: #666666; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000000; color: #FFFFFF; }
+    .card { background: #1C1C1E; border-color: #38383A; }
+    .brand img { border-color: #38383A; }
+    .check { background: #1A4D1A; color: #30D158; }
+    .eyebrow { color: #D4AF37; }
+    p { color: rgba(235, 235, 245, 0.65); }
+    .btn { background: #FFFFFF; color: #1A1A1A; }
+    .sub { color: #8E8E93; }
+    .sub a { color: rgba(235, 235, 245, 0.75); }
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="brand">
+      <img src="https://mrjstyle.github.io/looket-pages/assets/images/looket-icon-128.png" width="32" height="32" alt="Looket" />
+      <span class="wordmark">Looket</span>
+    </div>
+    <div class="check" aria-hidden="true">&#10003;</div>
+    <p class="eyebrow" id="eyebrow">Email Verified</p>
+    <h1 id="title">You&rsquo;re all set</h1>
+    <p id="desc">Your email address has been verified. Return to Looket to sign in and continue building your closet.</p>
+    <a class="btn" id="cta" href="styleai://">Open Looket</a>
+    <p class="sub">
+      <span id="hint">On desktop? Simply close this tab and sign in from the Looket app on your iPhone.</span><br />
+      <a id="support" href="https://mrjstyle.github.io/looket-pages/support/">Contact Support</a>
+    </p>
+  </main>
+  <script>
+    (function () {
+      var copy = {
+        en: {
+          pageTitle: "Looket — Email Verified",
+          eyebrow: "Email Verified",
+          title: "You\u2019re all set",
+          desc: "Your email address has been verified. Return to Looket to sign in and continue building your closet.",
+          cta: "Open Looket",
+          hint: "On desktop? Simply close this tab and sign in from the Looket app on your iPhone.",
+          support: "Contact Support"
+        },
+        zh: {
+          pageTitle: "Looket — 邮箱已验证",
+          eyebrow: "邮箱验证成功",
+          title: "验证已完成",
+          desc: "你的邮箱已验证成功，请返回 Looket 登录并继续管理你的智能衣橱。",
+          cta: "打开 Looket",
+          hint: "如果在电脑上打开，直接关闭此页面并回到手机 Looket App 登录即可。",
+          support: "联系支持"
+        },
+        "zh-Hant": {
+          pageTitle: "Looket — 信箱已驗證",
+          eyebrow: "信箱驗證成功",
+          title: "驗證已完成",
+          desc: "你的電子信箱已驗證成功，請返回 Looket 登入並繼續管理你的智慧衣櫥。",
+          cta: "打開 Looket",
+          hint: "若在電腦上開啟，直接關閉此分頁並回到手機 Looket App 登入即可。",
+          support: "聯絡支援"
+        },
+        fr: {
+          pageTitle: "Looket — E-mail vérifié",
+          eyebrow: "E-mail vérifié",
+          title: "Tout est prêt",
+          desc: "Votre adresse e-mail a été vérifiée. Retournez sur Looket pour vous connecter et continuer à organiser votre garde-robe.",
+          cta: "Ouvrir Looket",
+          hint: "Sur ordinateur ? Fermez simplement cet onglet et connectez-vous depuis l\u2019app Looket sur votre iPhone.",
+          support: "Contacter le support"
+        },
+        es: {
+          pageTitle: "Looket — Correo verificado",
+          eyebrow: "Correo verificado",
+          title: "Todo listo",
+          desc: "Tu dirección de correo electrónico ha sido verificada. Vuelve a Looket para iniciar sesión y seguir organizando tu armario.",
+          cta: "Abrir Looket",
+          hint: "¿En un ordenador? Cierra esta pestaña e inicia sesión desde la app Looket en tu iPhone.",
+          support: "Contactar soporte"
+        },
+        de: {
+          pageTitle: "Looket — E-Mail bestätigt",
+          eyebrow: "E-Mail bestätigt",
+          title: "Alles bereit",
+          desc: "Deine E-Mail-Adresse wurde bestätigt. Kehre zu Looket zurück, um dich anzumelden und deinen Kleiderschrank weiter einzurichten.",
+          cta: "Looket öffnen",
+          hint: "Am Desktop? Schließe diesen Tab einfach und melde dich in der Looket-App auf deinem iPhone an.",
+          support: "Support kontaktieren"
+        },
+        it: {
+          pageTitle: "Looket — Email verificata",
+          eyebrow: "Email verificata",
+          title: "Tutto pronto",
+          desc: "Il tuo indirizzo email è stato verificato. Torna su Looket per accedere e continuare a organizzare il tuo guardaroba.",
+          cta: "Apri Looket",
+          hint: "Da desktop? Chiudi questa scheda e accedi dall\u2019app Looket sul tuo iPhone.",
+          support: "Contatta il supporto"
+        },
+        pt: {
+          pageTitle: "Looket — E-mail verificado",
+          eyebrow: "E-mail verificado",
+          title: "Tudo pronto",
+          desc: "Seu endereço de e-mail foi verificado. Volte ao Looket para entrar e continuar organizando seu guarda-roupa.",
+          cta: "Abrir Looket",
+          hint: "No computador? Basta fechar esta aba e entrar pelo app Looket no seu iPhone.",
+          support: "Falar com o suporte"
+        }
+      };
+
+      function resolveLocale(raw) {
+        if (!raw) return null;
+        var lower = raw.toLowerCase();
+        if (lower.indexOf("hant") !== -1 || lower.indexOf("tw") !== -1 || lower.indexOf("hk") !== -1 || lower.indexOf("mo") !== -1) return "zh-Hant";
+        var base = lower.split("-")[0];
+        return copy[base] ? base : null;
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var lang = resolveLocale(params.get("lang")) || resolveLocale(navigator.language) || "en";
+      var t = copy[lang] || copy.en;
+      document.documentElement.lang = lang;
+      document.title = t.pageTitle;
+      document.getElementById("eyebrow").textContent = t.eyebrow;
+      document.getElementById("title").textContent = t.title;
+      document.getElementById("desc").textContent = t.desc;
+      document.getElementById("cta").textContent = t.cta;
+      document.getElementById("hint").textContent = t.hint;
+      document.getElementById("support").textContent = t.support;
+    })();
+  </script>
+</body>
+</html>
